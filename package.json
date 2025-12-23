@@ -24,7 +24,7 @@
     "drizzle-kit": "^0.31.6",
     "drizzle-orm": "^0.44.7",
     "jsonwebtoken": "^9.0.2",
-    "next": "15.5.2",
+    "next": "15.5.9",
     "openai": "^6.9.1",
     "p-queue": "^8.0.1",
     "pg": "^8.16.3",
